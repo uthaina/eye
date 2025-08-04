@@ -1,0 +1,44 @@
+body{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    color: white;
+}
+.eyes{
+    display: flex;
+    gap: 20px;
+}
+.eye{
+    display: flex;
+    align-items: center;
+    width: 200px;
+    height: 300px;
+    background: wheat;
+    border-radius: 50%/40%;
+    
+
+}
+.pupil{
+    background-color: black;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    animation-name: move_eyes;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    /* animation-fill-mode: both; */
+    /* animation-timing-function: ease-in-out; */
+    animation-delay: 1s;
+    animation-direction: alternate-reverse;
+}
+@keyframes move_eyes {
+    from{
+        transform: translate(0px,0px);
+    }
+    to{
+        transform: translate(150px);
+    }
+}
